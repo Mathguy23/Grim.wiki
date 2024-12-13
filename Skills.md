@@ -4,5 +4,7 @@
 | Hexahedron | Rerolls cost $1 less | Earn $1 per reroll in the shop | +1 free reroll in the shop per $7 spent on reroll | None |  |
 | Ocean | +1 hand size | +1 hand on final discard | +2 discards on final hand | None | Any discard which leaves you at 0 discards is considered a final discard |
 | Strike | +2 base Mult | +20 base Chips | Balance Base Chips and Base Mult. X1.2 Blind Size | None | Strike III will always trigger last |
+| Stake | +1 win ante, +1 hand size | +2 win ante, + 1 joker slot | X1.3 Blind Size for each Ante, +3 joker slots | Ocean I |  |
 | Ease | x0.9 Blind Size | x0.8 Blind Size | Prevents death if scored chips are at least 85% of required chips | Strike I |  |
+| Motley | Wild Cards cannot be debuffed | Arcana Packs have 2 The Lovers | Enchanced Cards are considered Wild Cards, All Arcana Packs have -1 option | Strike II |  |
 | Mystical | All Arcana Packs have +1 option and choice | All Arcana Packs and Tarot cards are free | 30% chance to create a Negative The Fool when a Tarot is used | Hexahedron I | Using a The Fool Tarot will never generate a Negative The Fool |
