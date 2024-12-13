@@ -7,4 +7,6 @@
 | Stake | +1 win ante, +1 hand size | +2 win ante, + 1 joker slot | X1.3 Blind Size for each Ante, +3 joker slots | Ocean I |  |
 | Ease | x0.9 Blind Size | x0.8 Blind Size | Prevents death if scored chips are at least 85% of required chips | Strike I |  |
 | Motley | Wild Cards cannot be debuffed | Arcana Packs have 2 The Lovers | Enchanced Cards are considered Wild Cards, All Arcana Packs have -1 option | Strike II |  |
+| Gravity | All Celestial Packs have +2 Options | X2 base Mult when playing your most played poker hand | Retrigger used Planet Cards | Strike II |  |
 | Mystical | All Arcana Packs have +1 option and choice | All Arcana Packs and Tarot cards are free | 30% chance to create a Negative The Fool when a Tarot is used | Hexahedron I | Using a The Fool Tarot will never generate a Negative The Fool |
+| Scarce | Jokers and Buffoon Packs do not appear in shop |  |  | Hexahedron II and Stake II | Using a The Fool Tarot will never generate a Negative The Fool |
