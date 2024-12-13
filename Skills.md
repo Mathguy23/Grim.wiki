@@ -5,8 +5,10 @@
 | Ocean | +1 hand size | +1 hand on final discard | +2 discards on final hand | None | Any discard which leaves you at 0 discards is considered a final discard |
 | Strike | +2 base Mult | +20 base Chips | Balance Base Chips and Base Mult. X1.2 Blind Size | None | Strike III will always trigger last |
 | Stake | +1 win ante, +1 hand size | +2 win ante, + 1 joker slot | X1.3 Blind Size for each Ante, +3 joker slots | Ocean I |  |
+| Ghost | Create a Spectral Card every 200 gained XP, -1 hand size | Gain an Ethereal Tag at the end of each shop, -2 hand size | Spectral Packs have +4 options and +2 choices, X0.5 to all XP sources  | Ocean II |  |
 | Ease | x0.9 Blind Size | x0.8 Blind Size | Prevents death if scored chips are at least 85% of required chips | Strike I |  |
-| Motley | Wild Cards cannot be debuffed | Arcana Packs have 2 The Lovers | Enchanced Cards are considered Wild Cards, All Arcana Packs have -1 option | Strike II |  |
+| Motley | Wild Cards cannot be debuffed | Arcana Packs have 2 The Lovers | Enhanced Cards are considered Wild Cards, All Arcana Packs have -1 option | Strike II |  |
 | Gravity | All Celestial Packs have +2 Options | X2 base Mult when playing your most played poker hand | Retrigger used Planet Cards | Strike II |  |
 | Mystical | All Arcana Packs have +1 option and choice | All Arcana Packs and Tarot cards are free | 30% chance to create a Negative The Fool when a Tarot is used | Hexahedron I | Using a The Fool Tarot will never generate a Negative The Fool |
-| Scarce | Jokers and Buffoon Packs do not appear in shop |  |  | Hexahedron II and Stake II | Using a The Fool Tarot will never generate a Negative The Fool |
+| Receipt | Earn $1 for every $7 earned at cash out | Vouchers and Booster Packs in shop are 30% off | Go up to -$25 in debt | Hexahedron II | Receipt III stacks with Credit Card |
+| Scarce | Jokers and Buffoon Packs do not appear in shop |  |  | Hexahedron II and Stake II |  |
