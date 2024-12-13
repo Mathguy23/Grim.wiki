@@ -1,4 +1,6 @@
 | Skill Name  | Tier I ability | Tier II ability | Tier III ability | Prerequisite(s) | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Chime | -1 Ante every 8th Ante | -1 Ante every 4th Ante | -1 Ante every 3rd Ante, -1 hand per round | None | Each tier only reduces ante once for any given ante. |
+| Hexahedron | Rerolls cost $1 less | Earn $1 per reroll in the shop | +1 free reroll in the shop per $7 spent on reroll | None |  |
 | Ease | x0.9 Blind Size | x0.8 Blind Size | Prevents death if scored chips are at least 85% of required chips | Strike I |  |
+| Mystical | All Arcana Packs have +1 option and choice | All Arcana Packs and Tarot cards are free | 30% chance to create a Negative The Fool when a Tarot is used | Hexahedron I | Using a The Fool Tarot will never generate a Negative The Fool |
