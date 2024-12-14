@@ -16,4 +16,5 @@
 | Scarce | Jokers and Buffoon Packs do not appear in shop |  |  | Hexahedron II and Stake II |  |
 | Prestige | Unlearn all other skills, +1 Legendary Token |  |  | Skillful I | You must have 2,500 XP spent this run to learn this skill |
 | Sticky | Eternal Jokers cost 100 XP to sell | Perishable Jokers last 3 extra rounds | Rental Jokers give $3 instead of -$3 | Stake I |  |
+| Fortunate | The Wheel of Fortune can create the Negative Edition | The Wheel of Fortune can't create the Foil Edition | The Wheel of Fortune is guaranteed to apply an edition | Mystical I | The Wheel has a 3.26%, 5.77%, or 23.08% chance to apply the Negative Edition for each tier of Fortunate respectively. |
 | Dash | Each shop has a Standard Pack | Standard Packs have X2 options |  | Motley II |  |
