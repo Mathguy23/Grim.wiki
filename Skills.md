@@ -27,3 +27,22 @@
  Skill Name  | Tier I cost/cumulative | Tier II cost/cumulative | Tier III cost/cumulative |
 | ------------- | ------------- | ------------- | ------------- |
 | Chime | 150 XP/150 XP | 250 XP/400 XP | 650 XP/1,050 XP |
+| Hexahedron | 300 XP/300 XP | 400 XP/700 XP | 750 XP/1,450 XP |
+| Ocean | 300 XP/300 XP | 350 XP/650 XP | 550 XP/1,200 XP |
+| Strike | 250 XP/250 XP | 450 XP/700 XP | 800 XP/1,500 XP |
+| Skillful | 300 XP/450 XP | 550 XP/1,000 XP | 1,000 XP/2,000 XP |
+| Stake | 150 XP/450 XP | 300 XP/750 XP | 800 XP/1,550 XP |
+| Ghost | 250 XP/800 XP | 350 XP/1,150 XP | 650 XP/1,800 XP |
+| Ease | 150 XP/400 XP | 200 XP/600 XP | 300 XP/900 XP |
+| Motley | 300 XP/1,000 XP | 400 XP/1,400 XP | 700 XP/2,100 XP |
+| Gravity | 200 XP/900 XP | 300 XP/1,200 XP | 550 XP/1,750 XP |
+| Mystical | 350 XP/650 XP | 500 XP/1,150 XP | 750 XP/1,900 XP |
+| Shelf | 150 XP/450 XP | 350 XP/800 XP |  |
+| Receipt | 150 XP/850 XP | 250 XP/1,100 XP | 600 XP/1,700 XP |
+| Scarce | 800 XP/2,250 XP |  |  |
+| Prestige | 500 XP/3,000 XP |  |  |
+| Sticky | 200 XP/650 XP | 350 XP/1,000 XP | 650 XP/1,650 XP |
+| Fortunate | 50 XP/700 XP | 200 XP/900 XP | 350 XP/1,250 XP |
+| Dash | 150 XP/1,550 XP | 250 XP/1,800 XP |  |
+| Blind Breaker | 0 XP/3,000 XP |  |  |
+| Spectral Shard | 0 XP/3,000 XP |  |  |
