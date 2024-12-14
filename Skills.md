@@ -22,6 +22,13 @@
 | Dash | Each shop has a Standard Pack | Standard Packs have X2 options |  | Motley II |  |
 | Blind Breaker | After main scoring, gives XMult equal to scored chips^0.15 |  |  | Prestige I | Blind Breaker cannot decrease your Mult. This skill requires a Legendary Token to learn |
 | Spectral Shard | Legendary Jokers may show up in shop or in packs |  |  | Prestige I | Jokers have a 1% chance to be legendary. This skill requires a Legendary Token to learn |
+| M | +3 base chips for Pair played this run. | Place Jolly Joker in shop at the start of each shop | Create Jolly Jimball | Strike I | You must have the Cryptid Mod for this skill to appear. The Jolly Joker in shop from M II will take up a shop slot. Jolly Jimball is destroyed when M III is unlearned |
+| ACE | Reroll Crash's Payload for this run. | The Fool can create Code Cards | All Program Packs contain POINTER:// | Ocean II (Prestige I for ACE III) | You must have the Cryptid Mod for this skill to appear. Unlearning ACE I has no effect. ACE III requires a Legendary Token to learn |
+| Energetic | +1 Energy Limit | Jokers with a type create create the corresponding Energy Card when sold | Jokers have a 1 in 5 chance to generate the Polychrome or Negative Edition when Energized | Hexahedron II | You must have the Pokermon Mod for this skill to appear. Being energized refers to an Energy card being used on a joker. |
+
+ Skill Name  | Tier IV ability | Prerequisite(s) | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| Sticky | Banana Jokers have a 1 in 8 chance to duplicate at end of round | Stake I | You must have the Cryptid Mod for this skill to appear. duplication is rolled before Banana Sticker's effect. |
 
 # Skills XP costs
  Skill Name  | Tier I cost/cumulative | Tier II cost/cumulative | Tier III cost/cumulative |
@@ -46,3 +53,10 @@
 | Dash | 150 XP/1,550 XP | 250 XP/1,800 XP |  |
 | Blind Breaker | 0 XP/3,000 XP |  |  |
 | Spectral Shard | 0 XP/3,000 XP |  |  |
+| M | 300 XP/550 XP | 400 XP/950 XP | 800 XP/1,750 XP |
+| ACE | 250 XP/900 XP | 600 XP/1,500 XP | 0 XP/4,500 XP |
+| Energetic | 150 XP/850 XP | 300 XP/1,150 XP | 350 XP/1,500 XP |
+
+ Skill Name  | Tier IV cost/cumulative |
+| ------------- | ------------- |
+| Chime | 800 XP/2,450 XP |
