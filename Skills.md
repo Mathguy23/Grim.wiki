@@ -18,3 +18,6 @@
 | Sticky | Eternal Jokers cost 100 XP to sell | Perishable Jokers last 3 extra rounds | Rental Jokers give $3 instead of -$3 | Stake I |  |
 | Fortunate | The Wheel of Fortune can create the Negative Edition | The Wheel of Fortune can't create the Foil Edition | The Wheel of Fortune is guaranteed to apply an edition | Mystical I | The Wheel has a 1.88%, 3.75%, or 15% chance to apply the Negative Edition for each tier of Fortunate respectively. |
 | Dash | Each shop has a Standard Pack | Standard Packs have X2 options |  | Motley II |  |
+| Blind Breaker | After main scoring, gives XMult equal to scored chips^0.15 |  |  | Motley II | Blind Breaker cannot decrease your Mult. This skill requires a Legendary Token to learn |
+| Spectral Shard | Legendary Jokers may show up in shop or in packs |  |  | Motley II | Jokers have a 1% chance to be legendary. This skill requires a Legendary Token to learn |
+
