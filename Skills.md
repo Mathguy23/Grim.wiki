@@ -1,3 +1,5 @@
+# Skills
+
 | Skill Name  | Tier I ability | Tier II ability | Tier III ability | Prerequisite(s) | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Chime | -1 Ante every 8th Ante | -1 Ante every 4th Ante | -1 Ante every 3rd Ante, -1 hand per round | None | Each tier only reduces ante once for any given ante. |
@@ -5,7 +7,7 @@
 | Ocean | +1 hand size | +1 hand on final discard | +2 discards on final hand | None | Any discard which leaves you at 0 discards is considered a final discard |
 | Strike | +2 base Mult | +20 base Chips | Balance Base Chips and Base Mult. X1.2 Blind Size | None | Strike III will always trigger last |
 | Skillful | +30 XP at end of round | Adds the number of levels on played poker hand to XP, on play | X2 to all XP sources | Chime I | Skillful II gives a maximum of 40 XP per play |
-| Stake | +1 win ante, +1 hand size | +2 win ante, + 1 joker slot | X1.3 Blind Size for each Ante, +3 joker slots | Ocean I |  |
+| Stake | +1 win ante, +1 hand size | +2 win ante, +1 joker slot | X1.3 Blind Size for each Ante, +3 joker slots | Ocean I |  |
 | Ghost | Create a Spectral Card every 200 gained XP, -1 hand size | Gain an Ethereal Tag at the end of each shop, -2 hand size | Spectral Packs have +4 options and +2 choices, X0.5 to all XP sources  | Ocean II |  |
 | Ease | x0.9 Blind Size | x0.8 Blind Size | Prevents death if scored chips are at least 85% of required chips | Strike I |  |
 | Motley | Wild Cards cannot be debuffed | Arcana Packs have 2 The Lovers | Enhanced Cards are considered Wild Cards, All Arcana Packs have -1 option | Strike II |  |
@@ -21,3 +23,7 @@
 | Blind Breaker | After main scoring, gives XMult equal to scored chips^0.15 |  |  | Prestige I | Blind Breaker cannot decrease your Mult. This skill requires a Legendary Token to learn |
 | Spectral Shard | Legendary Jokers may show up in shop or in packs |  |  | Prestige I | Jokers have a 1% chance to be legendary. This skill requires a Legendary Token to learn |
 
+# Skills XP costs
+ Skill Name  | Tier I cost/cumulative | Tier II cost/cumulative | Tier III cost/cumulative |
+| ------------- | ------------- | ------------- | ------------- |
+| Chime | 150 XP/150 XP | 250 XP/400 XP | 650 XP/1,050 XP |
