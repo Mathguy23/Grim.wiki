@@ -51,3 +51,73 @@ Stellar Cards upgrade suits, so that when ever a card wit that suit scores it gi
 | Skill Name  | Tier I ability | Tier II ability | Prerequisite(s) | Notes |
 | ------------- | ------------- | ------------- |  ------------- | ------------- |
 | Orbit | Lunar Cards and Stellar cards may show up in Shop | Dysnomia and LP944-20 may appear | Astronaut Class | |
+
+# Alchemist
+
+The Alchemist Class enables Ancient Packs and Elemental Cards to show up in shop. Elemental Cards have the same weight as Tarot and Planet cards in terms of the rate they show up in the shop. This class also enables new Enhancements to show up on Playing Cards in Packs or in Shop. This class bans The Devil Tarot Card.
+
+## Booster Packs
+
+| Name | Options | Choices | Card Type | Weight |
+| ------------- | ------------- | ------------- |  ------------- | ------------- |
+| Ancient Pack | 3 | 1 | Elemental | 3 |
+| Ancient Pack | 3 | 1 | Elemental | 3 |
+| Jumbo Ancient Pack | 5 | 1 | Elemental | 3 |
+| Mega Ancient Pack | 5 | 2 | Elemental | 1 |
+
+## Enhancements
+
+| Name | Ability | Enhancement Type | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| Lead Card | Tends to be shuffled lower in the deck. | Common | A solitary Lead Card a fourth of the deck's size lower in the deck on average. |
+| Iron Card | X1.2 Mult | Common | |
+| Platinum Card | +50 chips when held in hand | Precious | |
+| Silver Card | +$2 | Precious | |
+| Radium Card | 226 in 1,600 chance to destroy this card if held in hand at end of round, Otherwise +12 XP | Modern | |
+
+## Statuses
+
+Statuses may be added to Played Cards. Statuses expire when a certain thing happens to the card. Playing Cards in deck have a 4% chance to have each of the statuses (except Ultimate).
+
+| Name | Ability | Expiration Condition | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| Flint | Gains 1 Mult when played | On Discard |  |
+| Subzero | +1 drawn card this hand when played | Upon Scoring | The extra drawn card applies to your next draw of cards during the blind. |
+| Rocky | Scored Cards permanently gain +3 chips | Upon being held in hand during scoring |  |
+| Gust | +1 play size | Upon being drawn to hand while debuffed | Play Size refers to the selection limit for hands. the +1 Play Size only applied when the card is selected. |
+| Ultimate | Statuses cannot expire | None | A Playing Card must be played with the other 4 Statuses on it for it to gain this Status |
+
+## Elemental Cards
+
+| Name | Ability | Cost | Notes |
+| -- | -- | -- | -- |
+| Lead | Enhances 2 selected Cards to Lead Cards | $4 |  |
+| Iron | Enhances 2 selected Cards to Iron Cards | $4 |  |
+| Radium | Enhances a Common Card to a Radium Card | $4 | Common Cards are Cards with Common Enhancements |
+| Gold | Enhances a Common Card to a Gold Card | $4 | Common Cards are Cards with Common Enhancements |
+| Platinum | Enhances a Common Card to a Platinum Card | $4 | Common Cards are Cards with Common Enhancements |
+| Silver | Enhances a Common Card to a Silver Card | $4 | Common Cards are Cards with Common Enhancements |
+| Fire | Adds the Flint Status to a selected card | $4 |  |
+| Water | Adds the Subzero Status to a selected card | $4 |  |
+| Rock | Adds the Rocky Status to a selected card | $4 |  |
+| Air | Adds the Gust Status to a selected card | $4 |  |
+
+## Jokers
+
+| Name | Ability | Rarity | Cost | Notes |
+| -- | -- | -- | -- | -- |
+| Cohesion | +12 Mult if hand contains two cards of the same status | Common | $4 |  |
+| Absolute Zero | Subzero Cards draw an additional card | Common | $6 | This stacks with other copies of Absolute Zero |
+| Precious Joker | Earn $1 at end of round for each Precious Card in your full deck | Uncommon | $8 | Gold Cards are considered Precious |
+
+## Spectral Cards
+
+| Name | Ability | Cost | Notes |
+| -- | -- | -- | -- |
+| Philosophy | Adds a status to all cards in hand. |  | Cannot apply Ultimate Status. |
+
+## Tags
+
+| Name | Ability | Minimum Ante | Notes |
+| -- | -- | -- | -- |
+| Philosopher's Tag | Gives a free Mega Ancient Pack | 2 |  |
