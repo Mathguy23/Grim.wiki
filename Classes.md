@@ -37,6 +37,10 @@ Stellar Cards upgrade suits, so that when ever a card wit that suit scores it gi
 | Sun | Hearts | 1.8 | 0.35 |
 | Sirius | Diamonds | 2.5 | 0.3 |
 | Canopus | Spades | 4 | 0.22 |
-| LP944 - 20 | Cards with No Suit | 6 | 0.15 |
+| LP944-20 | Cards with No Suit | 6 | 0.15 |
 
 ## Skills
+
+| Skill Name  | Tier I ability | Tier II ability | Prerequisite(s) | Notes |
+| ------------- | ------------- | ------------- |  ------------- | ------------- |
+| Orbit | Lunar Cards and Stellar cards may show up in Shop | Dysnomia and LP944-20 may appear | Astronaut Class | |
