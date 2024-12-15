@@ -10,7 +10,7 @@ This class allows you to "pack" cards by moving them to your consumable slots ar
 
 # Astronaut
 
-This class allows cards in Celestial Packs to have a chance to be a Lunar Card or Stellar Card. If you do NOT have the Observatory Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 34% and 22% for a Stellar Card. If you have the Observatory Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 35% and 24% for a Stellar Card.
+This class allows cards in Celestial Packs to have a chance to be a Lunar Card or Stellar Card. If you do NOT have the Telescope Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 34% and 22% for a Stellar Card. If you have the Telescope Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 35% and 24% for a Stellar Card.
 
 ## Lunar Cards
 
