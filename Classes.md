@@ -39,6 +39,13 @@ Stellar Cards upgrade suits, so that when ever a card wit that suit scores it gi
 | Canopus | Spades | 4 | 0.22 |
 | LP944-20 | Cards with No Suit | 6 | 0.15 |
 
+## Spectral Cards
+
+| Name | Ability | Cost | Notes |
+| -- | -- | -- | -- |
+| Moon X | Increase every lunar levels by 1 |  | Dysnomia will not be upgraded if you do not have Orbit II learned. |
+| Iron Core | Upgrade a random suit by 3 levels |  | LP944-20 does not count. |
+
 ## Skills
 
 | Skill Name  | Tier I ability | Tier II ability | Prerequisite(s) | Notes |
