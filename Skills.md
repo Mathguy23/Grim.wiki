@@ -61,4 +61,4 @@
 
  Skill Name  | Tier IV cost/cumulative |
 | ------------- | ------------- |
-| Chime | 800 XP/2,450 XP |
+| Sticky | 800 XP/2,450 XP |
