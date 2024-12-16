@@ -10,7 +10,7 @@ This class allows you to "pack" cards by moving them to your consumable slots ar
 
 # Astronaut
 
-This class allows cards in Celestial Packs to have a chance to be a Lunar Card or Stellar Card. If you do NOT have the Telescope Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 34% and 22% for a Stellar Card. If you have the Telescope Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 35% and 24% for a Stellar Card.
+This class allows cards in Celestial Packs to have a chance to be a Lunar Card or Stellar Card. If you do NOT have the Telescope Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 34% and 22% for a Stellar Card. If you have the Telescope Voucher the chance of a Planet Card in a Celestial Pack being replaced with a Lunar Card is 35% and 24% for a Stellar Card. To unlock this class you must in any run learn the Gravity III skill.
 
 ## Lunar Cards
 
@@ -54,7 +54,7 @@ Stellar Cards upgrade suits, so that when ever a card wit that suit scores it gi
 
 # Alchemist
 
-The Alchemist Class enables Ancient Packs and Elemental Cards to show up in shop. Elemental Cards have the same weight as Tarot and Planet cards in terms of the rate they show up in the shop. This class also enables new Enhancements to show up on Playing Cards in Packs or in Shop. This class bans The Devil Tarot Card.
+The Alchemist Class enables Ancient Packs and Elemental Cards to show up in shop. Elemental Cards have the same weight as Tarot and Planet cards in terms of the rate they show up in the shop. This class also enables new Enhancements to show up on Playing Cards in Packs or in Shop. This class bans The Devil Tarot Card. To unlock this class you must in any run at any point have 52 Wild Cards in the full deck at the same time.
 
 ## Booster Packs
 
@@ -121,3 +121,44 @@ Statuses may be added to Played Cards. Statuses expire when a certain thing happ
 | Name | Ability | Minimum Ante | Notes |
 | -- | -- | -- | -- |
 | Philosopher's Tag | Gives a free Mega Ancient Pack | 2 |  |
+
+# Explorer
+
+This class grants the ability to change to different Areas during you run, each coming with their own upsides and downsides. You may only have one area's effect at one time so, entering another area will rid you of the effect of our current one. Each Area has a region, Area Packs only contain Areas from your current region. To unlock this class you must win any run with 10 skills (a class counts as one for this unlock) learned at the time of winning.
+
+## Booster Packs
+
+| Name | Options | Choices | Card Type | Weight |
+| ------------- | ------------- | ------------- |  ------------- | ------------- |
+| Area Pack | 2 | 1 | Area | Cannot show up naturally |
+
+## Tags
+
+| Name | Ability | Minimum Ante | Notes |
+| -- | -- | -- | -- |
+| Grid Tag | Gives a free Area Pack | 2 | Cannot show up naturally |
+
+## Area Cards
+
+| Name | Effect | Region | Notes |
+| -- | -- | -- | -- |
+| Classic | No Effect | Classic | |
+| Plains | -$1 per hand remaining, +$1 per discard remaining at end of round. | Classic | The -$1 per hand at end of round stacks with the base $1 per hand remaining at end of round. |
+| Market | +2 shop slots, All cards and packs in shop 50% more | Classic | |
+| Landfill | +2 discards per round, -1 hands per round | Classic | |
+| Graveyard | Spectral Cards may appear in Shop | Spooky | You start in this area if you play on Ghost Deck |
+| Ghost Town | 1 in 3 chance to earn $15 at cashout. Earn no XP | Spooky | |
+| Midnight | Cards have a 30% chance to be drawn face down, face down cards give X2.5 Mult on final hand. | Spooky | |
+| Dungeon | Every Boss Blind is a Showdown Blind | Sewer | This rerolls the current Boss blind if it isn't a showdown, but the boss blind will not be rerolled upon leaving this Area. Showdown Blinds give double XP for defeating them. |
+| Tunnel | on first hand of round, upgrade your most played poker hand if it is played otherwise half it's level | Sewer | The hand level will remain above 0 and non-fractional. |
+| Toxic Waste | +2 discards per round. On play, -1 discard | Sewer | Discards cannot become negative due to this. |
+| Metro | Earn 100% more XP. No shops | Metro | This card can show up when in any region. Area Cards from the Classic, Spooky, or Sewer region may show up while in this Area. |
+| Aether | All cards and packs in shop are 50% off. Earn 50% more XP | Aether | This card have a 7% chance to replace an Area Card in an Area Pack if you own the Hyperspace Joker, otherwise it cannot show up. Area Cards from any region may show up while in this Area.|
+
+## Jokers
+
+| Name | Ability | Rarity | Cost | Notes |
+| -- | -- | -- | -- | -- |
+| Hyperspace | X1 Mult | Uncommon | $4 | Gives X4 Mult instead when in the Aether Area |
+| Tourist | This Joker gains X0.75 Mult for each unique Area visited | Uncommon | $6 | Only counts when an Area Card is used. |
+| Brochure | +1 option in Area Packs | Common | $5 |  |
