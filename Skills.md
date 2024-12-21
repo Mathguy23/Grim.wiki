@@ -26,6 +26,8 @@
 | ACE | Reroll Crash's Payload for this run. | The Fool can create Code Cards | All Program Packs contain POINTER:// | Ocean II (Prestige I for ACE III) | You must have the Cryptid Mod for this skill to appear. Unlearning ACE I has no effect. ACE III requires a Legendary Token to learn. |
 | Energetic | +1 Energy Limit | Jokers with a type create create the corresponding Energy Card when sold | Jokers have a 1 in 5 chance to generate the Polychrome or Negative Edition when Energized | Hexahedron II | You must have the Pokermon Mod for this skill to appear. Being energized refers to an Energy card being used on a joker. |
 | Painted | Colour Cards gain 2 rounds when obtained | Upgrade a random Colour Card when the Boss Blind is defeated | Colour Cards may be used twice | Motley I | You must have the More Fluff Mod for this skill to appear. With Painted III, Colour Cards do not leave the consumable slots on first usage. |
+| Decay | Planet cards, Celestial Packs, Tarot cards, and Arcana Packs do not appear in shop |  |  | Hexahedron I | You must have the Ortalab Mod for this skill to appear. |
+| Mágica | Loteria Cards can appear in Arcana Packs | All Chalupa Packs have X2 options, choices, and cost | 80% chance to create a The Rooster when a The Rooster is used. | Strike II and Shelf II | You must have the Ortalab Mod for this skill to appear. |
 
  Skill Name  | Tier IV ability | Prerequisite(s) | Notes |
 | ------------- | ------------- | ------------- | ------------- |
@@ -58,6 +60,8 @@
 | ACE | 250 XP/900 XP | 600 XP/1,500 XP | 0 XP/4,500 XP |
 | Energetic | 150 XP/850 XP | 300 XP/1,150 XP | 350 XP/1,500 XP |
 | Painted | 250 XP/1,250 XP | 300 XP/1,550 XP | 400 XP/1,950 XP |
+| Decay | 300 XP/1,800 XP |  |  |
+| Mágica | 300 XP/600 XP | 400 XP/1,000 XP | 800 XP/1,800 XP |
 
  Skill Name  | Tier IV cost/cumulative |
 | ------------- | ------------- |
